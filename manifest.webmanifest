@@ -1,0 +1,22 @@
+{
+  "id": "./SucessoApp.html",
+  "name": "Rotina do Sucesso",
+  "short_name": "Rotina",
+  "description": "Organização pessoal, produtividade e desenvolvimento individual.",
+  "lang": "pt-BR",
+  "start_url": "./SucessoApp.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f2",
+  "theme_color": "#176b4b",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "./rotina-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
